@@ -1,5 +1,9 @@
 # AGENTS.md — Encuesta Movilidad (Qwik + Cloudflare Worker + D1)
 
+> **Descripcion corta:** Guía de agentes del frontend Qwik con Cloudflare Worker y base D1 de la encuesta de movilidad.
+>
+> **Descripcion larga:** Fechada 2026-04-23, describe la arquitectura (Qwik con rutas `/`, `/avanza` y `/movilidad`, Worker Hono y D1), archivos clave, variables de entorno y endpoints consumidos. Detalla además el Worker `encuesta-worker/` (stack, estructura, endpoints) y las tablas D1 `encuestas_avanza` y `encuestas_movilidad`. Cierra con un resumen del deploy paso a paso (remite a `DEPLOY.md`), las reglas del proyecto (CORS abierto, email en minúsculas, migraciones `V{número}__`) y el estado de implementación con las URLs activas en Cloudflare.
+
 ## Fecha
 2026-04-23
 

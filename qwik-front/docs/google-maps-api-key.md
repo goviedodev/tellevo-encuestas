@@ -1,5 +1,9 @@
 # Google Maps API Key — Referencia de Seguridad
 
+> **Descripcion corta:** Referencia de seguridad sobre la API key de Google Places inyectada en el bundle del frontend de encuestas.
+>
+> **Descripcion larga:** Explica el origen de la key (prefijo `VITE_`), su flujo en el código y el riesgo de quedar expuesta públicamente en el bundle. Establece como mitigación obligatoria las restricciones de dominio en Google Cloud Console, el procedimiento de rotación si fue comprometida y alternativas futuras como proxy vía Worker o secret de Cloudflare.
+
 > **Resumen:** La API key de Google Places se inyecta en el bundle del frontend. Esto la expone públicamente, por lo que **es obligatorio** configurar restricciones de dominio en Google Cloud Console.
 
 ---

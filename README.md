@@ -1,5 +1,9 @@
 # Encuesta Movilidad
 
+> **Descripcion corta:** Visión general de la aplicación de encuestas de movilidad con las encuestas parametrizadas Avanza y Movilidad.
+>
+> **Descripcion larga:** Describe la arquitectura, la estructura del proyecto, el frontend Qwik (tecnologías, rutas, desarrollo local, build, deploy y variables de entorno) el backend de desarrollo en `python-backend/` (FastAPI + SQLite, endpoints de email_exists y guardado), la configuración Nginx con Certbot, el modelo de datos compartido por `encuestas_avanza` y `encuestas_movilidad`, las reglas del proyecto (CORS abierto, email en minúsculas, migraciones `V{número}__`) y las URLs de producción en Cloudflare. Recopila información sobre hábitos de transporte de los trabajadores.
+
 Aplicación de encuestas de movilidad para recopilar información sobre hábitos de transporte de los trabajadores. Soporta dos encuestas parametrizadas: **Avanza** y **Movilidad**.
 
 ## Arquitectura

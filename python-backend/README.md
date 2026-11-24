@@ -1,5 +1,9 @@
 # Encuesta Movilidad Backend
 
+> **Descripcion corta:** README del backend FastAPI para recolectar y consultar encuestas de movilidad.
+>
+> **Descripcion larga:** Describe sus características, instalación (prerrequisitos y setup), ejecución del servidor, los endpoints de operaciones sobre encuestas y el modelo de datos de la encuesta. Incluye la estructura del proyecto, las dependencias y notas de desarrollo.
+
 A FastAPI backend service for collecting and managing mobility survey data (encuesta de movilidad). This API handles survey submissions related to transportation habits, work commutes, and mobility patterns.
 
 ## Features

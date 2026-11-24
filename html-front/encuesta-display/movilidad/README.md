@@ -1,5 +1,9 @@
 # Variables de ambiente
 
+> **Descripcion corta:** README del frontend Qwik City de la encuesta Movilidad con sus variables de ambiente.
+>
+> **Descripcion larga:** Comienza con las variables `VITE_GOOGLE_MAPS_APIKEY` y `VITE_API_BASE_URL` y continúa con el README estándar de Qwik City: estructura, desarrollo, preview, producción, servidor Express, generación estática y despliegue en Cloudflare Pages. Es una copia idéntica de los README de `qwik-front/avanza` y `qwik-front/movilidad`.
+
 VITE_GOOGLE_MAPS_APIKEY=<api-key>
 VITE_API_BASE_URL=https://encuesta.tellevoapp.com:443
 
