@@ -1,5 +1,9 @@
 # SSL Certificate Installation with Certbot
 
+> **Descripcion corta:** Guía para obtener y renovar con Certbot el certificado SSL de `ms-encuesta.tellevoapp.com`.
+>
+> **Descripcion larga:** Cubre los prerrequisitos (Nginx instalado y en ejecución), los pasos para obtener el certificado y su renovación.
+
 This guide provides instructions for obtaining and managing an SSL certificate for `ms-encuesta.tellevoapp.com` using Certbot.
 
 ## Prerequisites

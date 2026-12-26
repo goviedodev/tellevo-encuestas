@@ -1,5 +1,9 @@
 # Consultas a la Base de Datos D1
 
+> **Descripcion corta:** Cómo consultar y administrar la base de datos D1 de las encuestas de movilidad.
+>
+> **Descripcion larga:** Describe la información de la base y sus tablas, consultas con `wrangler` (ver, contar y filtrar registros, estructura de la tabla), verificación de datos vía API y los schemas de `encuestas_avanza` y `encuestas_movilidad`.
+
 Este documento describe cómo consultar y administrar la base de datos D1 para las encuestas de movilidad.
 
 ---

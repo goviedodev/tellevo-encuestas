@@ -1,5 +1,9 @@
 # Agent Guidelines for Movilidad Survey Project
 
+> **Descripcion corta:** Guía de agentes para el frontend Qwik de la encuesta Movilidad.
+>
+> **Descripcion larga:** Lista los comandos de build, lint, formato y desarrollo (`npm run build`, `build.types`, `lint`, `fmt`) y las guías de estilo: TypeScript estricto, componentes con `component$`, nombres, imports con alias `~/*`, manejo de errores y reglas de ESLint. Este archivo es una copia idéntica de los de `qwik-front/avanza` y `qwik-front/movilidad`.
+
 ## Build Commands
 
 - **Build**: `npm run build` (full production build)
